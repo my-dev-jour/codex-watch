@@ -4055,7 +4055,8 @@
     "1843ba1162f70ea83bd73b449a51086120300a9fe89ad9cb41f85cb3d36b4979",
     "da707ba29da19bfb44023d1fb965227d8246d23388b4417e891093f5f57a30c7",
     "0c71bbba9b3a2f8eec6c8719b7be862b8be0f78c0089b5d31725d88a5416c87f",
-    "fcb7fe904528d597e071ba306eecfd5bd2323fd08c799d5c4a65565272dc6728"
+    "fcb7fe904528d597e071ba306eecfd5bd2323fd08c799d5c4a65565272dc6728",
+    "e83686cd1c5d6d4378f902f1f44964371ec908c3344599956aa0bd00be300edc"
   ],
   "source_baselines": {
     "community_usage": true,
@@ -4104,7 +4105,7 @@
       "* GPT‑6 Rosalind Research promotional pricing is available at least through December 31, 2026.",
       "Daybreak access requires approval through the OpenAI Daybreak/Trusted Access for Cyber program . Daybreak Blue usage with GPT-5.6 Sol uses the GPT-5.6 Sol rates. For standard GPT-6 Astra pricing, use the GPT-6 Astra row above. Model availability and any private-preview terms are separate from these standard rates. Daybreak Red requires separate approval and provisioning.",
       "A typical Codex task using GPT-6.2 Sol may consume between 2 and 15 credits per task.",
-      "Fast mode: When using credits, Fast mode is charged at 2× the Standard rate for the same model. Supported models include GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna, where available.",
+      "Fast mode: When using credits, Fast mode is usually charged at 2× the Standard rate for the same model. Supported models include GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna, where available. Through December 31, 2026, Fast mode on supported models uses credits at the Standard speed rate for the same model on ChatGPT Business Standard and Premium seats.",
       "Ultrafast : When using credits, GPT-6 Astra Ultrafast and GPT-6.1 Sol Ultrafast are charged at 6× the Standard rate for the selected model. Ultrafast is available in ChatGPT Work and Codex on Pro $500 and eligible Enterprise and Edu plans. Pro $200 also includes GPT-6.2 Sol Ultrafast in Codex using existing plan limits. For GPT-6.2 Astra and GPT-6.2 Sol, purchased-credit Ultrafast usage is charged at a promotional 3× Standard rate through February 28, 2027, and 6× starting March 1, 2027 (Pacific time).",
       "When you’re signed in with a ChatGPT account, auto-review safety checks are free and don’t count toward your plan’s usage limits. Code review and other Codex tasks continue to use the applicable rates.",
       "Codex, ChatGPT Work, Excel, PowerPoint, Word, and Workspace Agents share agentic usage and credits when available on your plan. See Codex pricing and usage limits .",
@@ -4242,9 +4243,10 @@
       "Can Support reset my usage limits?",
       "No. OpenAI Support does not reset ChatGPT or Codex usage limits. If you reach a limit, wait until it resets or use another available option shown in your account.",
       "How do one-time usage-limit resets work?",
-      "OpenAI may occasionally provide eligible users with a one-time reset of Codex or ChatGPT Work usage limits. Eligibility, the limits affected, and any redemption or expiration requirements may vary by offer. Future resets are not guaranteed.",
+      "OpenAI may occasionally provide eligible users with a one-time reset of Codex or ChatGPT Work usage limits. Eligibility, the limits affected, and any redemption or expiration requirements may vary by offer. Future resets are not guaranteed. Eligible ChatGPT Business users who received the November 24, 2026, banked reset have seven days from the grant to use it. See How resets work in Codex to find your reset and check its expiration.",
       "An automatic reset is applied directly to the usage limits covered by the announcement. The automatic reset itself is not saved for later. Usage after it is applied counts toward your refreshed allowance. Some offers may also include a separate banked reset. If you receive one, check your account or the offer for redemption and expiration details.",
-      "We do not provide an additional reset, credit, refund, or other compensation solely because you were not eligible for a one-time reset, did not notice a correctly applied reset, or did not use a banked reset before its stated expiration."
+      "We do not provide an additional reset, credit, refund, or other compensation solely because you were not eligible for a one-time reset, did not notice a correctly applied reset, or did not use a banked reset before its stated expiration.",
+      "For free promotional resets, Support does not investigate whether a reset should have been granted or applied. For other usage issues, contact Support if your usage appears incorrect or access has not returned after the stated reset time."
     ]
   },
   "weekly_digests": [
