@@ -4066,7 +4066,8 @@
     "6ed57b2a69c469dd3ff7401c629b467cc2e6f463ac8a197dc322c49b460ac504",
     "594e1946775f074b52e1090f197e1df2ccd6a458e9faee5e65248a4135c32bea",
     "bc2941e36ddabb2ecca4fa00101e0c2ee090d40891ff023c8c077ebd9908f36f",
-    "ff914f14b10d038c190ab193d822bbcb355e3409f8aa80bde8677b98bc6b1937"
+    "ff914f14b10d038c190ab193d822bbcb355e3409f8aa80bde8677b98bc6b1937",
+    "fb9d42d014b91e560b93d498d4ce90ee1a3c3653080fd0d8c88d7c3ee5a00e9a"
   ],
   "source_baselines": {
     "community_usage": true,
@@ -4107,13 +4108,13 @@
       "For ChatGPT Business, standard ChatGPT seats use included plan limits first . If the workspace has purchased credits, eligible usage can continue from the shared credit pool after an included limit is reached. Usage-based Codex-only seats include Codex usage only and require workspace credits from first use.",
       "Enterprise and Edu workspaces on credit-based flexible pricing scale usage with credits and do not have fixed rate limits; workspaces without flexible pricing remain subject to their plan limits.",
       "Reasoning choices such as Ultra are not separate model rows in this rate card: Ultra uses maximum reasoning and may run additional agents for eligible users, so credit usage still depends on the model used and the tokens produced by the task and any agents it runs.",
-      "Note : GPT-5.6 Sol’s promotional pricing is available at least through Nov 21, 2026. The promotion applies to eligible usage paid for with purchased credits. Included plan usage, 5-hour and weekly limits are unchanged.",
+      "Note : We previously noted that GPT-5.6 Sol promotional pricing for eligible usage paid for with purchased credits would be available at least through November 21. The promotion has now ended. The table shows the current rates. Earlier usage follows the rates in effect at the time.",
       "In this rate card, the GPT-6 Cyber row applies to Codex usage by customers with approved GPT-6 Cyber access through Daybreak Red. Daybreak Red approval alone does not grant access to GPT-6 Cyber. Fast and Ultrafast modes are not supported for GPT-6 Cyber.",
       "For Enterprise Codex usage when you sign in with ChatGPT, there is no 272K-input-token pricing threshold and no additional context-length charge. The standard credit rate for the selected Codex model applies regardless of context length. This guidance applies only to the sign-in-with-ChatGPT flow; API-key pricing is separate.",
       "* Access to the Astra for Law model configuration requires approval through Trusted Access . Promotional pricing is available at least through December 31, 2026.",
       "† The GPT-6.2 Astra for Law configuration requires approval through Trusted Access. Standard mode only; Fast and Ultrafast are not available at launch. Promotional pricing is available at least through December 31, 2026.",
       "* GPT‑6 Rosalind Research promotional pricing is available at least through December 31, 2026.",
-      "Daybreak access requires approval through the OpenAI Daybreak/Trusted Access for Cyber program . Daybreak Blue usage with GPT-5.6 Sol uses the GPT-5.6 Sol rates. For standard GPT-6 Astra pricing, use the GPT-6 Astra row above. Model availability and any private-preview terms are separate from these standard rates. Daybreak Red requires separate approval and provisioning.",
+      "D aybreak Blue and Daybreak Red require OpenAI approval. For organization access, a ChatGPT workspace owner or API organization owner must apply for Daybreak Blue . The rates listed here do not grant access. Daybreak Blue usage with GPT-5.6 Sol uses the GPT-5.6 Sol rates. For standard GPT-6 Astra pricing, use the GPT-6 Astra row above. Model availability and any private-preview terms are separate from these standard rates. Daybreak Red requires separate approval and provisioning .",
       "A typical Codex task using GPT-6.2 Sol may consume between 2 and 15 credits per task.",
       "Fast mode: When using credits, Fast mode is usually charged at 2× the Standard rate for the same model. Supported models include GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna, where available. Through December 31, 2026, Fast mode on supported models uses credits at the Standard speed rate for the same model on ChatGPT Business Standard and Premium seats.",
       "Ultrafast : When using credits, GPT-6 Astra Ultrafast and GPT-6.1 Sol Ultrafast are charged at 6× the Standard rate for the selected model. Ultrafast is available in ChatGPT Work and Codex on Pro $500 and eligible Enterprise and Edu plans. Pro $200 also includes GPT-6.2 Sol Ultrafast in Codex using existing plan limits. For GPT-6.2 Astra and GPT-6.2 Sol, purchased-credit Ultrafast usage is charged at a promotional 3× Standard rate through February 28, 2027, and 6× starting March 1, 2027 (Pacific time).",
@@ -4220,7 +4221,7 @@
       "Are credits refundable?",
       "Credits are non-refundable unless required by law or contract, or an approved exception applies. Unused credits may qualify for a refund for a verified billing error, confirmed unauthorized activity, or a confirmed OpenAI service failure or incorrect account restriction. Credits already used can be reviewed only for a verified billing correction or confirmed unauthorized use, subject to applicable law or contract. We may restore credits in cases of confirmed account compromise, as described below. If you believe an exception applies to your credit purchase, contact OpenAI Support for a review.",
       "Do credits expire or roll over?",
-      "Credits expire 12 months from purchase. Credits purchased in Japan after November 13, 2026 expire 180 days from purchase. Unused credits do not roll over.",
+      "Purchased credits expire 12 months from purchase. Credits purchased in Japan after November 13, 2026 expire 180 days from purchase. Unused credits do not roll over. If you received credits through a promotion, check the offer terms for the expiration date.",
       "What happens if credits are used due to a compromised account?",
       "If your account is compromised and credits are used without authorization, report the incident immediately using the Unauthorized Activity webform and contact OpenAI Support using the chat bubble in the bottom-right corner of this page. We will investigate the incident, restore lost credits if misuse is confirmed, and assist with password resets and security controls. We also recommend that you take immediate steps to secure the account by following the steps outlined here: How can I report fraud or suspicious activity?",
       "Are credits transferable?",
@@ -4236,7 +4237,7 @@
       "The Plugins Directory is visible across ChatGPT plans. Whether a member can install or use a plugin depends on their plan, workspace settings, role, surface, and any app permissions the plugin requires. For Business and Enterprise/Edu workspaces, admins and owners manage plugin installation in Admin console . Select the intended ChatGPT workspace and open Plugins . Manage underlying app access in Workspace settings > Apps . To open the Apps page from Admin console , select the intended ChatGPT workspace, open Plugins , and select Manage Legacy Apps . For workspace app and plugin controls, see: Admin controls, security, and compliance for plugins and apps . A plugin can include skills, apps, ",
       "Sites availability depends on your plan, workspace, and what you want to do. For availability details, see: Creating and using ChatGPT Sites .",
       "Workspace admins can control Sites creation and public publishing through the settings available to their plan.",
-      "The controls available depend on your plan and workspace settings. If you can’t find a control you expect, contact OpenAI Support.",
+      "The controls available depend on your plan and workspace settings.",
       "Usage limits by plan",
       "If you’re nearing or have reached a Codex limit, open Settings or your usage dashboard . Check which allowance is exhausted, your credit balance, and any reset time shown. In an active Codex CLI session, enter /status.",
       "At launch, standard Codex Cloud environments have no separate VM charge. Model usage counts toward your normal Codex usage limits and applicable credits or billing.",
@@ -4271,7 +4272,7 @@
       "OpenAI may occasionally provide eligible users with a one-time reset of Codex or ChatGPT Work usage limits. Eligibility, the limits affected, and any redemption or expiration requirements may vary by offer. Future resets are not guaranteed. Eligible ChatGPT Business users who received the November 24, 2026, banked reset have seven days from the grant to use it. See How resets work in Codex to find your reset and check its expiration.",
       "An automatic reset is applied directly to the usage limits covered by the announcement. The automatic reset itself is not saved for later. Usage after it is applied counts toward your refreshed allowance. Some offers may also include a separate banked reset. If you receive one, check your account or the offer for redemption and expiration details.",
       "We do not provide an additional reset, credit, refund, or other compensation solely because you were not eligible for a one-time reset, did not notice a correctly applied reset, or did not use a banked reset before its stated expiration.",
-      "For free promotional resets, Support does not investigate whether a reset should have been granted or applied. If access has not returned after the stated reset time, contact Support ."
+      "For free promotional resets, OpenAI Support is unable to investigate whether a reset should have been granted or applied."
     ]
   },
   "weekly_digests": [
