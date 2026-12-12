@@ -50,7 +50,9 @@
     "0.175.0",
     "0.177.0",
     "0.177.1",
-    "0.176.1"
+    "0.176.1",
+    "0.177.3",
+    "0.177.2"
   ],
   "initialized": true,
   "last_run_utc": "2026-08-18T06:17:55.029540+00:00",
@@ -4108,7 +4110,11 @@
     "8340c0349bcebf48c834034bddbc9fe53867a5d72847095306cde80c7720e939",
     "c4117c43d9bfe827d817ec14d6c1c92f721a30ad45049766633ccbb9c2d31ffc",
     "a790e70457af502addab1d091f8654deb727a4030c0edafadee8a9269f387e62",
-    "e7a605fddc188124df93f0fba5beea91ff41eb72d6542da78ac20507b501a83e"
+    "e7a605fddc188124df93f0fba5beea91ff41eb72d6542da78ac20507b501a83e",
+    "00fbb45900bd853948150021eeb66b174e66860bcfbb149dcd808d3c1ae8f4e9",
+    "e72e0457ca576e4db22a5f2c7aa040f84659e4ca200b0cba703bd1f093e6eafa",
+    "661a9b98b83f18d10fb9fd5d22b09c88badf656c90c02efb8a883380a6370fd9",
+    "67790d852c1f5f6aaaed127ecf6fa5aaf570adbdbeee8a97c334ed0f7f979998"
   ],
   "source_baselines": {
     "community_usage": true,
@@ -4150,14 +4156,16 @@
       "Enterprise and Edu workspaces on credit-based flexible pricing scale usage with credits and do not have fixed rate limits; workspaces without flexible pricing remain subject to their plan limits.",
       "Reasoning choices such as Ultra are not separate model rows in this rate card: Ultra uses maximum reasoning and may run additional agents for eligible users, so credit usage still depends on the model used and the tokens produced by the task and any agents it runs.",
       "Note : We previously noted that GPT-5.6 Sol promotional pricing for eligible usage paid for with purchased credits would be available at least through November 21. The promotion has now ended. The table shows the current rates. Earlier usage follows the rates in effect at the time.",
+      "If your plan includes Work and Codex usage, the GPT-6.3 Astra rates below apply when you use credits. At Standard speed, GPT-6.3 Astra and GPT-6.2 Astra use the same number of credits per token.",
       "In this rate card, the GPT-6 Cyber row applies to Codex usage by customers with approved GPT-6 Cyber access through Daybreak Red. Daybreak Red approval alone does not grant access to GPT-6 Cyber. Fast and Ultrafast modes are not supported for GPT-6 Cyber.",
+      "Model-specific pricing",
       "For Enterprise Codex usage when you sign in with ChatGPT, there is no 272K-input-token pricing threshold and no additional context-length charge. The standard credit rate for the selected Codex model applies regardless of context length. This guidance applies only to the sign-in-with-ChatGPT flow; API-key pricing is separate.",
       "* Access to the Astra for Law model configuration requires approval through Trusted Access . Promotional pricing is available at least through December 31, 2026.",
       "† The GPT-6.2 Astra for Law configuration requires approval through Trusted Access. Standard mode only; Fast and Ultrafast are not available at launch. Promotional pricing is available at least through December 31, 2026.",
       "* GPT‑6 Rosalind Research promotional pricing is available at least through December 31, 2026.",
       "D aybreak Blue and Daybreak Red require OpenAI approval. For organization access, a ChatGPT workspace owner or API organization owner must apply for Daybreak Blue . The rates listed here do not grant access. Daybreak Blue usage with GPT-5.6 Sol uses the GPT-5.6 Sol rates. For standard GPT-6 Astra pricing, use the GPT-6 Astra row above. Model availability and any private-preview terms are separate from these standard rates. Daybreak Red requires separate approval and provisioning .",
       "A typical Codex task using GPT-6.2 Sol may consume between 2 and 15 credits per task.",
-      "Fast mode: When using credits, Fast mode is usually charged at 2× the Standard rate for the same model. Supported models include GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna, where available. Through December 31, 2026, Fast mode on supported models uses credits at the Standard speed rate for the same model on ChatGPT Business Standard and Premium seats.",
+      "Fast mode: When using credits, Fast mode is usually charged at 2× the Standard rate for the same model. Supported models include GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna, where available. Through December 31, 2026, Fast mode on supported models uses credits at the Standard speed rate for the same model on ChatGPT Business Standard and Premium seats.",
       "Ultrafast : When using credits, GPT-6 Astra Ultrafast and GPT-6.1 Sol Ultrafast are charged at 6× the Standard rate for the selected model. Ultrafast is available in ChatGPT Work and Codex on Pro $500 and eligible Enterprise and Edu plans. Pro $200 also includes GPT-6.2 Sol Ultrafast in Codex using existing plan limits. For GPT-6.2 Astra and GPT-6.2 Sol, purchased-credit Ultrafast usage is charged at a promotional 3× Standard rate through February 28, 2027, and 6× starting March 1, 2027 (Pacific time).",
       "When you’re signed in with a ChatGPT account, auto-review safety checks are free and don’t count toward your plan’s usage limits. Code review and other Codex tasks continue to use the applicable rates.",
       "Codex, ChatGPT Work, Excel, PowerPoint, Word, and Workspace Agents share agentic usage and credits when available on your plan. See Codex pricing and usage limits .",
@@ -4354,6 +4362,7 @@
     "4b4915128060790264b1c001bf46c0becaae08c1da1cc5e9abac1a70cc41bce4",
     "e665d7a291481b2d920e48c86a513fb2a351e80780b1d3307069df5d40a4aced",
     "92796abf202f45f613f61d818fab0a28b01c0e01c82762ef8c30440a600a5818",
-    "a2b9d61b35e4120da68efcc4c6d3bce59434e9ed4ad685f207415421d29d2e3d"
+    "a2b9d61b35e4120da68efcc4c6d3bce59434e9ed4ad685f207415421d29d2e3d",
+    "281e420498b9d96bbebf0297953138a1072f7abd93378ed9ec6baddd970f39c9"
   ]
 }
