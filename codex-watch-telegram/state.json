@@ -52,7 +52,8 @@
     "0.177.1",
     "0.176.1",
     "0.177.3",
-    "0.177.2"
+    "0.177.2",
+    "0.177.4"
   ],
   "initialized": true,
   "last_run_utc": "2026-08-18T06:17:55.029540+00:00",
@@ -4114,7 +4115,9 @@
     "00fbb45900bd853948150021eeb66b174e66860bcfbb149dcd808d3c1ae8f4e9",
     "e72e0457ca576e4db22a5f2c7aa040f84659e4ca200b0cba703bd1f093e6eafa",
     "661a9b98b83f18d10fb9fd5d22b09c88badf656c90c02efb8a883380a6370fd9",
-    "67790d852c1f5f6aaaed127ecf6fa5aaf570adbdbeee8a97c334ed0f7f979998"
+    "67790d852c1f5f6aaaed127ecf6fa5aaf570adbdbeee8a97c334ed0f7f979998",
+    "3b9b671ef521d2ed72dccdeb179dece3d73259b93cce86a6deb7ef7af4b18706",
+    "32e5dace9622f68f74f9e6886f8f67f43c932e5653755579c31b10bd1f70a40a"
   ],
   "source_baselines": {
     "community_usage": true,
