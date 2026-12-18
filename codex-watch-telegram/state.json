@@ -4136,7 +4136,8 @@
     "d789ad3537f6df0d7dd29855d72f164a52da625cffd3539242c5cc53fd05ad0b",
     "94d7407ee78085e5df9f0836c6007216921dec37b9f9cfdb66e1b0d388fecffe",
     "97589da2a0506757cf41cfe1678dedf59b246640478edbd7f0c40c02c7ba83b0",
-    "e0900d8e426eab20037ac5b84fa172680ac3eb0a9975d055994931228a005b75"
+    "e0900d8e426eab20037ac5b84fa172680ac3eb0a9975d055994931228a005b75",
+    "e59e6a828fa4a11609dfed7ab20291281956aab089ad3175f116dffdc2693360"
   ],
   "source_baselines": {
     "community_usage": true,
@@ -4165,12 +4166,13 @@
       "With fixed Chat pricing, GPT-6.2 Sol costs 10 credits per message at Medium, High or Extra High where available.",
       "GPT-6 Pro uses GPT-6 Astra and costs 50 credits per message under fixed Chat pricing. Pro on the combined slider is a reasoning level. Use the token rate for the model that answered instead.",
       "GPT-5.5 Rosalind Discovery and GPT-5.5 Rosalind Research are available only to select Enterprise plans. Learn about GPT-Rosalind for life sciences research .",
+      "On eligible ChatGPT Enterprise workspaces, live video in ChatGPT Voice uses additional credits while video is on. The Voice minute rate in the table applies separately.",
       "If your usage record lists Agent mode, use the 30-credit message rate under Legacy rates . For image generation, check the image model’s token rates below.",
       "Images have an included daily budget. The number of generations varies by image model and request. Additional eligible usage consumes credits where the workspace permits.",
       "Deep research includes 5 queries per rolling 24-hour period, starting with the first query. Additional queries use credits at the rate above.",
       "Generating an image can use credits even if you start on Instant . The image model and the billable tokens it processes and generates determine the cost. This is still a credit charge under your workspace agreement.",
       "For GPT-Image-2, use the image row for image inputs and outputs. Use the text row for your prompt and any text output tokens the image model reports. There’s no fixed credit charge per image.",
-      "Voice pricing remains unchanged. Voice in ChatGPT continues to cost 1.25 credits per minute during the beta and after general availability. See Fixed rates for ChatGPT features for details.",
+      "The base rate for Voice in ChatGPT is 1.25 credits per minute. See Fixed rates for ChatGPT features for the additional Enterprise live-video charge.",
       "In the Available in column, Work includes tasks in the separate Work tab and requests at Medium or higher on the combined slider, including Pro . For Codex, use this table unless your agreement specifies the Legacy Codex rate card . API usage is billed separately.",
       "The table shows credits per 1 million tokens at Standard speed. For Fast or Ultrafast , check the speed multipliers below.",
       "The GPT-5.6 Sol promotion has ended. Earlier usage follows the rates in effect at the time.",
@@ -4179,6 +4181,7 @@
       "For Enterprise Codex usage when you sign in with ChatGPT, there is no 272K-input-token pricing threshold and no additional context-length charge. The standard credit rate for the selected Codex model applies regardless of context length. This guidance applies only to the sign-in-with-ChatGPT flow; API-key pricing is separate.",
       "* Access to the Astra for Law model configuration requires approval through Trusted Access . Promotional pricing is available at least through December 31, 2026.",
       "† The GPT-6.2 Astra for Law configuration requires approval through Trusted Access. Standard mode only; Fast and Ultrafast are not available at launch. Promotional pricing is available at least through December 31, 2026.",
+      "‡ GPT-6.3 Astra for Law requires Trusted Access approval and supports Standard speed only. Promotional rates apply through March 31, 2027.",
       "* GPT‑6 Rosalind Research promotional pricing is available at least through December 31, 2026.",
       "Daybreak Blue and Daybreak Red require OpenAI approval. For organization access, a ChatGPT workspace owner or API organization owner must apply for Daybreak Blue . The rates listed here do not grant access. Daybreak Blue usage with GPT-5.6 Sol uses the GPT-5.6 Sol rates. For standard GPT-6 Astra pricing, use the GPT-6 Astra row above. Model availability and any private-preview terms are separate from these standard rates. Daybreak Red requires separate approval and provisioning.",
       "A typical Codex task using GPT-6.2 Sol may consume between 2 and 15 credits per task.",
