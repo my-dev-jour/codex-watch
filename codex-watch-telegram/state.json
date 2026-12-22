@@ -4170,7 +4170,7 @@
       "With fixed Chat pricing, GPT-6.2 Sol costs 10 credits per message at Medium, High or Extra High where available.",
       "GPT-6 Pro uses GPT-6 Astra and costs 50 credits per message under fixed Chat pricing. Pro on the combined slider is a reasoning level. Use the token rate for the model that answered instead.",
       "GPT-5.5 Rosalind Discovery and GPT-5.5 Rosalind Research are available only to select Enterprise plans. Learn about GPT-Rosalind for life sciences research .",
-      "On eligible ChatGPT Enterprise workspaces, live video in ChatGPT Voice uses additional credits while video is on. The Voice minute rate in the table applies separately.",
+      "On eligible ChatGPT Enterprise workspaces, live video in ChatGPT Voice uses an additional 0.5 credits per minute while video is on. The Voice minute rate in the table applies separately.",
       "If your usage record lists Agent mode, use the 30-credit message rate under Legacy rates . For image generation, check the image model’s token rates below.",
       "Images have an included daily budget. The number of generations varies by image model and request. Additional eligible usage consumes credits where the workspace permits.",
       "Deep research includes 5 queries per rolling 24-hour period, starting with the first query. Additional queries use credits at the rate above.",
