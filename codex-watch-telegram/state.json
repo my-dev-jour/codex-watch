@@ -4401,6 +4401,7 @@
       "For Enterprise workspaces with token-based billing in USD, continuation can depend on the workspace budget and user limits. Contact your workspace admin to identify the relevant limit and available options.",
       "For plans with included allowances or credit-based billing, if you reach a usage limit during an active turn, Codex can continue working on that turn, subject to fair-use limits. After that turn, check the Codex usage page or the limit banner for the options available on your plan, such as adding credits, applying an available reset, upgrading, or waiting for the limit to reset.",
       "For more details, see: Codex usage limits .",
+      "This retirement doesn’t change API access or Codex sessions that use your own API key.",
       "Can Support reset my usage limits?",
       "No. OpenAI Support does not reset ChatGPT or Codex usage limits. If you reach a limit, wait until it resets or use another available option shown in your account.",
       "Can I get a refund, credits, or a reset if a task fails?",
