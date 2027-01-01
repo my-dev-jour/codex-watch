@@ -4153,7 +4153,8 @@
     "fde7d9a52342e7c8ea7a8e3d9f3f3b71b06ac2106644b06fbe218b652c571c1a",
     "a07c1e60ecbb44c41d254b35ec99b9606a790e2152b7f2ae4f1365deddd7c3ab",
     "ab7ab98253f3d56fb3bd23f51798577fa3a241977b5577a2a45f911068e5c6b3",
-    "d022b6145bc7ea05e5460940b6d26bf9e37dc670a77937ad687eb9aadf4d8a29"
+    "d022b6145bc7ea05e5460940b6d26bf9e37dc670a77937ad687eb9aadf4d8a29",
+    "a6753a1acc8414fdc3c884ed1cf55ce029706e72ff9f6da739c5098aa0deb957"
   ],
   "source_baselines": {
     "community_usage": true,
@@ -4179,7 +4180,7 @@
       "Per message. In a separate Chat, the reply costs 10 credits . One prompt and its response count as one message.",
       "By token. In combined Chat and Work, a reply using 10,000 uncached input tokens and 4,000 output tokens at Standard speed costs 1.5 credits (0.5 for input and 1 for output). Actual usage varies by task.",
       "For requests billed by token, credit usage depends on the model and the number of input and output tokens. Where applicable, cached input tokens are charged at a lower rate.",
-      "With fixed Chat pricing, GPT-6.2 Sol costs 10 credits per message at Medium, High or Extra High where available.",
+      "With fixed Chat pricing, GPT-6.2 Sol costs 10 credits per message at Medium, High, or Extra High where available.",
       "GPT-6 Pro uses GPT-6 Astra and costs 50 credits per message under fixed Chat pricing. Pro on the combined slider is a reasoning level. Use the token rate for the model that answered instead.",
       "GPT-5.5 Rosalind Discovery and GPT-5.5 Rosalind Research are available only to select Enterprise plans. Learn about GPT-Rosalind for life sciences research .",
       "On eligible ChatGPT Enterprise workspaces, live video in ChatGPT Voice uses an additional 0.5 credits per minute while video is on. The Voice minute rate in the table applies separately.",
@@ -4221,13 +4222,13 @@
       "Legacy Codex pricing applies only to eligible models in workspaces with an existing legacy pricing agreement. Newer models, including GPT-6.2 Astra and GPT-6.2 Sol, use token-based credit pricing even if your workspace still uses legacy pricing for other models. If you’re unsure, check your agreement or contact OpenAI Sales .",
       "The legacy rate card expresses Codex usage as approximate average credits per message or pull request. Actual credit usage can vary based on task size, model choice, and reasoning requirements. For GPT-6 Sol and GPT-6 Luna, average legacy usage is approximately 5 credits and 1 credit per message, respectively.",
       "Which rate card should I use?",
-      "Use this card for credit-based pricing. The token rates also apply to eligible Health, Gov and ChatGPT for Teachers workspaces that use credits. If your Enterprise agreement lists prices in US dollars, use the Enterprise token-based rate card . You can also compare Enterprise billing models .",
+      "Use this card for credit-based pricing. The token rates also apply to eligible Health, Gov, and ChatGPT for Teachers workspaces that use credits. If your Enterprise agreement lists prices in US dollars, use the Enterprise token-based rate card . You can also compare Enterprise billing models .",
       "Chat Thinking and Pro in separate Chat have a fixed cost per message. Once your role has Work access and the combined experience, higher reasoning uses the model’s token rates. The amount varies with the work the model does. You still pay in credits, not US dollars.",
       "At general availability, eligible members with Work access will switch automatically unless your workspace has an approved extension. Chat-only members can keep using Chat Thinking where available until it retires. After that, they’ll have Instant only unless an admin enables Work for their role.",
       "Why did a conversation that started on Instant use credits?",
       "Instant text replies don’t use credits. An image or a step that uses higher reasoning can. Check the model or feature that handled that step.",
       "Does higher reasoning always cost more?",
-      "No. Under fixed Chat pricing, GPT-6.2 Sol costs 10 credits per message at Medium, High or Extra High. When you pay by token, a higher reasoning level can use more tokens, but it doesn’t change the per-token rate for the same model at the same speed.",
+      "No. Under fixed Chat pricing, GPT-6.2 Sol costs 10 credits per message at Medium, High, or Extra High. When you pay by token, a higher reasoning level can use more tokens, but it doesn’t change the per-token rate for the same model at the same speed.",
       "How does paying by token affect my credit usage?",
       "Your total depends on the model, speed, and how much input and output your tasks use. Short requests can use fewer credits than a fixed message charge. Long answers, additional agents, or faster speeds can use more."
     ],
@@ -4338,7 +4339,7 @@
       "How many credits do Word, Excel, Sheets and PowerPoint use?",
       "Personal credits apply to eligible requests once you reach a limit.",
       "Credit use depends on the model and the tokens it reads and generates. Rates for these add-ins can differ from the Standard credit rates above.",
-      "Available models vary by plan, region and add-in.",
+      "Available models vary by plan, region, and add-in.",
       "A typical ChatGPT for Excel/Sheets task may use 5–20 credits per message.",
       "A typical ChatGPT for PowerPoint task may use 10–50 credits per message.",
       "Can I buy credits on a Free or Go plan?",
@@ -4357,7 +4358,7 @@
       "If you suspect someone used your credits without permission, secure your account and report the activity using the Unauthorized Activity webform . Select Report fraudulent activity involving my account .",
       "Once your account is secure, we can review whether the credits qualify for restoration. For steps to protect your account, see: How can I report fraud or suspicious activity?",
       "Are credits transferable?",
-      "Credits in your balance have no cash value. You can’t transfer them to someone else, resell them or give them away. If gifting is available to you, you can buy a separate credit gift for an eligible personal account.",
+      "Credits in your balance have no cash value. You can’t transfer them to someone else, resell them, or give them away. If gifting is available to you, you can buy a separate credit gift for an eligible personal account.",
       "What terms govern the purchase of credits?",
       "Credits are subject to the above and the Service credit terms ."
     ],
